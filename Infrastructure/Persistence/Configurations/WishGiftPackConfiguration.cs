@@ -24,6 +24,6 @@ public sealed class WishGiftPackConfiguration : IEntityTypeConfiguration<WishGif
         builder.HasOne(wg => wg.GiftPack)
             .WithMany()
             .HasForeignKey(wg => wg.GiftPackId)
-            .OnDelete(DeleteBehavior.Cascade);
+            .OnDelete(DeleteBehavior.Restrict);
     }
 }
