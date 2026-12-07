@@ -1,1 +1,8 @@
-<Solution />
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Api/Api.csproj" Id="f3f06a53-a7a3-4b1c-8013-8651cbb88d56" />
+    <Project Path="Application/Application.csproj" Id="bc437177-cc0e-420b-b4bf-eee173d5fcde" />
+    <Project Path="Domain/Domain.csproj" Id="6cf5b0af-7f56-4101-9786-3fdf2c8c1f74" />
+    <Project Path="Infrastructure/Infrastructure.csproj" Id="a63505c1-f2d7-495a-a016-4f5464130596" />
+  </Folder>
+</Solution>

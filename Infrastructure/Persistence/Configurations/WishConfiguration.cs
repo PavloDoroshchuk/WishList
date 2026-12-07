@@ -30,12 +30,9 @@ public sealed class WishConfiguration : IEntityTypeConfiguration<Wish>
 
         builder.Property(w => w.UpdatedAt);
 
-        builder.OwnsOne(w => w.Attributes, attributes =>
-        {
-            attributes.Property(a => a.Age).HasColumnName("age");
-            attributes.Property(a => a.City).HasColumnName("city");
-            attributes.Property(a => a.ClothingSize).HasColumnName("clothing_size");
-        });
+        builder.OwnsOne(w => w.Attributes)
+            .ToJson("attributes")
+            .HasColumnType("jsonb");
         builder.Navigation(w => w.Attributes).IsRequired();
 
         builder.HasMany(w => w.WishGiftPacks)
